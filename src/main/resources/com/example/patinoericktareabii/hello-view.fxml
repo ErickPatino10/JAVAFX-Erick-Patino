@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.patinoericktareabii.Controller"
+            style="-fx-background-color:#1a1a2e;">
+
+    <top>
+        <Label text="SISTEMA ESTUDIANTIL - JAVA FX"
+               style="-fx-font-size:20px;
+                      -fx-font-weight:bold;
+                      -fx-text-fill:#e94560;
+                      -fx-padding:15;"/>
+    </top>
+
+    <left>
+        <VBox spacing="10"
+              style="-fx-padding:15;
+                     -fx-background-color:#16213e;
+                     -fx-border-color:#533483;
+                     -fx-background-radius:10;
+                     -fx-border-radius:10;">
+
+            <Label text="ENCUESTA ESTUDIANTIL"
+                   style="-fx-text-fill:white;
+                          -fx-font-weight:bold;"/>
+
+            <Label text="Nombre" style="-fx-text-fill:white;"/>
+            <TextField fx:id="txtNombre"/>
+
+            <Label text="Edad" style="-fx-text-fill:white;"/>
+            <TextField fx:id="txtEdad"/>
+
+            <Label text="Carrera" style="-fx-text-fill:white;"/>
+            <ComboBox fx:id="cmbCarrera"/>
+
+            <Label text="Semestre" style="-fx-text-fill:white;"/>
+            <ComboBox fx:id="cmbSemestre"/>
+
+            <Label text="Materias Favoritas"
+                   style="-fx-text-fill:white;"/>
+
+            <ListView fx:id="lstMaterias"
+                      prefHeight="120"/>
+
+            <HBox spacing="10">
+                <Button text="Registrar Encuesta"
+                        onAction="#registrarEncuesta"/>
+
+                <Button text="Limpiar"
+                        onAction="#limpiarEncuesta"/>
+            </HBox>
+
+        </VBox>
+    </left>
+
+    <center>
+        <VBox spacing="10"
+              style="-fx-padding:15;
+                     -fx-background-color:#16213e;
+                     -fx-border-color:#e94560;
+                     -fx-background-radius:10;
+                     -fx-border-radius:10;">
+
+            <Label text="CALCULADORA"
+                   style="-fx-text-fill:white;
+                          -fx-font-weight:bold;"/>
+
+            <Label text="Número 1" style="-fx-text-fill:white;"/>
+            <TextField fx:id="txtNumero1"/>
+
+            <Label text="Número 2" style="-fx-text-fill:white;"/>
+            <TextField fx:id="txtNumero2"/>
+
+            <Label text="Operación" style="-fx-text-fill:white;"/>
+            <ComboBox fx:id="cmbOperacion"/>
+
+            <Button text="Calcular"
+                    onAction="#calcular"/>
+
+            <Label text="Resultado" style="-fx-text-fill:white;"/>
+            <TextField fx:id="txtResultado"
+                       editable="false"/>
+
+            <HBox spacing="10">
+
+                <Button text="Limpiar"
+                        onAction="#limpiarCalculo"/>
+
+                <Button text="Al Historial"
+                        onAction="#agregarHistorial"/>
+
+            </HBox>
+
+            <Label text="Historial"
+                   style="-fx-text-fill:white;"/>
+
+            <ListView fx:id="lstHistorial"
+                      prefHeight="120"/>
+
+            <Button text="Borrar Historial"
+                    onAction="#borrarHistorial"/>
+
+        </VBox>
+    </center>
+
+</BorderPane>
